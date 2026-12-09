@@ -1,0 +1,13 @@
+<RCC>
+  <qresource prefix="/ueopt">
+    <file alias="background.png">../../ui/background.png</file>
+    <file alias="opti-logo.png">../../ui/opti-logo.png</file>
+    <file alias="optiue.png">../../optiue.png</file>
+    <file alias="Inter-Regular.ttf">../../ui/Inter-Regular.ttf</file>
+    <file alias="Inter-Bold.ttf">../../ui/Inter-Bold.ttf</file>
+    <file alias="INTER-LICENSE.txt">../../ui/INTER-LICENSE.txt</file>
+    <file alias="qt-theme.qss">qt-theme.qss</file>
+    <file alias="strings/es.json">../../ui/strings/es.json</file>
+    <file alias="engine-detection.json">../../ui/engine-detection.json</file>
+  </qresource>
+</RCC>

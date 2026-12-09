@@ -1,0 +1,11 @@
+@echo off
+setlocal
+pushd "%~dp0"
+"%~dp0OptiUE.exe" %*
+set "exit_code=%ERRORLEVEL%"
+if not "%exit_code%"=="0" (
+  echo OptiUE exited with code %exit_code%.
+  pause
+)
+popd
+exit /b %exit_code%
